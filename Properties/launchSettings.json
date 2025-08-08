@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "reversing the num": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
